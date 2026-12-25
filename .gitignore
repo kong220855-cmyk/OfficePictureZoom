@@ -1,0 +1,14 @@
+/build/
+/package/*.exe
+/package/*.zip
+/package/*.sha256
+/viewer/target/
+/target/
+/perf/
+.vs/
+*.user
+*.pdb
+*.tmp
+~$*
+Thumbs.db
+Desktop.ini
